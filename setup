@@ -1,4 +1,4 @@
-cd ~/tv-site
+cd ~/tv_site
 git init
 git add .
 git commit -m "Initial TV setup landing page"
