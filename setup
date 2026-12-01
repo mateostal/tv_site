@@ -1,0 +1,7 @@
+cd ~/tv-site
+git init
+git add .
+git commit -m "Initial TV setup landing page"
+git branch -M main
+git remote add origin https://github.com/majinmateo/tv_site.git
+git push -u origin main
